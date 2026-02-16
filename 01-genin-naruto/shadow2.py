@@ -12,7 +12,7 @@ def forge_flag
     a = random.choice(CHAKRA_POOL)
     b = random.choice(CHAKRA_POOL)
     n = random.randint(1000, 9999)
-    return f"CTF{{{a}_{b}_{n}}}"
+    return f"0DAY{{{a}_{b}_{n}}}"
 
 def summon_clones():
     print("[+] Attempting Shadow Clone Jutsu...\n")
@@ -31,3 +31,4 @@ def summon_clones():
             print(forge_flag)
 
 summon_clones()
+
